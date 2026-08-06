@@ -1,0 +1,620 @@
+/* ===================================
+            FONTES
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ===================================
+            RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===================================
+            BODY
+=================================== */
+
+body{
+
+
+    background:linear-gradient(
+        180deg,
+        #f7dfd4,
+        #ffd1dd,
+        #ffb2cd
+    );
+
+    font-family:"Inter",sans-serif;
+    animation:fade 1s;
+
+}
+
+.logo{
+
+    transition:.4s;
+
+}
+
+.logo:hover{
+
+    transform:rotate(360deg);
+
+}
+
+/* ===================================
+            HEADER
+=================================== */
+
+header{
+
+    padding:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.logo{
+
+    font-size:35px;
+
+    color:#6e1528;
+
+}
+
+/* ===================================
+            HERO
+=================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.small-text{
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    color:#6e1528;
+
+    font-size:13px;
+
+    margin-bottom:20px;
+
+}
+
+.hero h1{
+
+    font-family:"Cormorant Garamond",serif;
+
+     animation: subir 1.5s ease;
+
+    font-size:72px;
+
+    font-weight:600;
+
+    max-width:700px;
+
+    line-height:1.1;
+
+}
+
+.description{
+
+    margin-top:35px;
+
+    max-width:650px;
+
+    color:#6e1528;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+/* ===================================
+            TODAS AS SEÇÕES
+=================================== */
+
+section{
+
+    padding:120px 12%;
+
+}
+
+section h2{
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:50px;
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+/* ===================================
+            CARTA
+=================================== */
+
+.letter{
+
+    background:white;
+
+    border:1px solid #efe8e4;
+
+    position:relative;
+
+    width:700px;
+
+    max-width:100%;
+
+    margin:auto;
+
+    padding:60px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 40px rgba(255, 0, 0, 0.322);
+
+}
+
+.letter p{
+
+    margin-bottom:25px;
+
+    line-height:2;
+
+    color:#6e1528;
+
+}
+
+.letter::before{
+
+    content:"♡";
+
+    position:absolute;
+
+    top:18px;
+
+    right:25px;
+
+    color:#d8a4af;
+
+    font-size:20px;
+
+}
+
+/* ===================================
+            THINGS
+=================================== */
+
+.things-list{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.thing{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    font-size:28px;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.thing:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.thing p{
+
+    margin-top:18px;
+
+    font-size:17px;
+
+}
+
+/* ===================================
+            MUSIC
+=================================== */
+
+.music-card{
+
+    width:350px;
+
+    max-width:100%;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+}
+
+.music-card span{
+
+    font-size:45px;
+
+}
+
+.music-card p{
+
+    margin-top:20px;
+
+}
+
+/* ===================================
+            SURPRISE
+=================================== */
+
+.surprise{
+
+    text-align:center;
+
+}
+
+button{
+
+    margin-top:30px;
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:999px;
+
+    background:#d8a4af;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 8px 20px rgba(216,164,175,.35);
+
+}
+
+button:hover{
+
+    transform:translateY(-4px) scale(1.05);
+
+    background:#ca909b;
+
+}
+
+/* ===================================
+            FOOTER
+=================================== */
+
+footer{
+
+    padding:50px;
+
+    text-align:center;
+
+    color:#6e1528;
+
+}
+
+/* ===================================
+            RESPONSIVIDADE
+=================================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+    font-size:50px;
+
+}
+
+section{
+
+    padding:80px 8%;
+
+}
+
+.letter{
+
+    padding:35px;
+
+}
+
+section h2{
+
+    font-size:38px;
+
+}
+
+}
+
+#messageBox{
+
+    margin-top:40px;
+
+}
+
+.card{
+
+    background:white;
+
+    width:500px;
+
+    max-width:90%;
+
+    margin:auto;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    animation: aparecer .5s ease;
+
+}
+
+.card h3{
+
+    margin-bottom:20px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:35px;
+
+}
+
+.card p{
+
+    line-height:2;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes subir{
+
+    from{
+
+        opacity:0;
+        transform:translateY(50px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+.thing:hover{
+
+    transform:
+    translateY(-10px)
+    rotate(-2deg);
+
+}
+
+/* ============================
+        FLORES NO FUNDO
+============================ */
+
+body::before{
+
+    content:"🌸";
+
+    position:fixed;
+
+    top:10%;
+
+    left:5%;
+
+    font-size:35px;
+
+    opacity:.15;
+
+    animation:flutuar1 8s ease-in-out infinite;
+
+}
+
+body::after{
+
+    content:"🌷";
+
+    position:fixed;
+
+    bottom:15%;
+
+    right:6%;
+
+    font-size:35px;
+
+    opacity:.15;
+
+    animation:flutuar2 10s ease-in-out infinite;
+
+}
+
+@keyframes flutuar1{
+
+    0%{
+
+        transform:translateY(0px) rotate(0deg);
+
+    }
+
+    50%{
+
+        transform:translateY(-20px) rotate(8deg);
+
+    }
+
+    100%{
+
+        transform:translateY(0px) rotate(0deg);
+
+    }
+
+}
+
+@keyframes flutuar2{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(20px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+.heart{
+
+    position:absolute;
+
+    pointer-events:none;
+
+    animation:subir 2s linear forwards;
+
+    font-size:20px;
+
+}
+
+@keyframes subir{
+
+    0%{
+
+        opacity:1;
+
+        transform:translateY(0) scale(1);
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        transform:translateY(-120px) scale(2);
+
+    }
+
+}
